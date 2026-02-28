@@ -1,0 +1,3 @@
+- [x] Update view_card.php: Restructure the card HTML to have a header with Vijay photo on left, TVK logo on right, and TVK full form centered in red. Then, list all info fields in one column, adding booth_number and polling_station, removing Status and Approval Date.
+- [x] Update style.css: Add CSS for .card-header to position photos and title, and style the red color for TVK full form.
+- [ ] Test the card display.

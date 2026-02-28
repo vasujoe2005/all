@@ -1,0 +1,11 @@
+user login:
+name = User
+email = user@gmail.com
+phone number = 1234567890
+password = 123
+
+database name = theatre_booking
+
+booking date is added
+
+PLEASE CHANGE THE ADDRESS IN THE FOOTER IN ALL THE PAGES..

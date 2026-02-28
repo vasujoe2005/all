@@ -1,0 +1,158 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #9cd69c; /* Light green background */
+    color: #333; /* Dark text color for readability */
+}
+
+.container {
+    max-width: 1200px; /* Set a maximum width for the container */
+    margin: 0 auto; /* Center the container */
+    padding: 20px; /* Add some padding */
+}
+
+/* Header Styles */
+header {
+    background: #4CAF50; /* Green background for header */
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    display: flex; /* Use flexbox for header layout */
+    flex-direction: column; /* Stack items vertically */
+    align-items: center; /* Center items horizontally */
+}
+
+header h1 {
+    margin: 0;
+}
+h2 {
+    text-align: center;
+    margin: 20px 0;
+    color: #000000;
+}
+h10 {
+    font-size: x-large;
+    text-align: center;
+    color: #eefcf0;
+}
+/* Button Styles */
+.btn {
+    display: inline-block;
+    background: #4CAF50; /* Green button */
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    margin: 5px; /* Space between buttons */
+}
+
+.btn:hover {
+    background: #45a049; /* Darker green on hover */
+}
+
+/* Main Content Styles */
+main {
+    padding: 20px;
+}
+
+/* Form Styles */
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 15px auto;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+textarea,
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #4CAF50; /* Button color */
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+/* Message Styles */
+.message {
+    text-align: center; /* Center the message */
+    margin: 20px;
+    color: #d9534f; /* Red color for error messages */
+}
+
+.success {
+    color: #5cb85c; /* Green color for success messages */
+}
+
+/* Product and Category Styles */
+.products,
+.categories {
+    display: flex; /* Use flexbox for layout */
+    flex-wrap: wrap; /* Allow items to wrap to the next line */
+    gap: 20px; /* Space between items */
+}
+
+.product-item,
+.category-block {
+    background-color: #f9f9f9; /* Light background color */
+    border: 1px solid #ddd; /* Border around the item */
+    border-radius: 5px; /* Rounded corners */
+    padding: 15px; /* Padding inside the item */
+    width: calc(33.333% - 20px); /* Three items per row with gap */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    transition: transform 0.2s; /* Smooth transition for hover effect */
+    text-align: center; /* Center text */
+}
+
+/* Hover effect for product and category items */
+.product-item:hover,
+.category-block:hover {
+    transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .product-item,
+    .category-block {
+        width: calc(50% - 20px); /* Two items per row on smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .product-item,
+    .category-block {
+        width: 100%; /* One item per row on very small screens */
+    }
+}
+
+/* Footer Styles */
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background: #4CAF50; /* Green background for footer */
+    color: #fff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

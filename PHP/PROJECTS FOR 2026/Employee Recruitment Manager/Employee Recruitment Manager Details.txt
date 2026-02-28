@@ -1,0 +1,8 @@
+DATABASE NAME : recruit_manager_db
+
++------------------------+-----------+
+|        USERNAME         |  PASSWORD |
++-------------------------+-----------+
+| candidate1@gmail.com    | 123       |
+| recruiter1@gmail.com    | 123       |
++-------------------------+-----------+

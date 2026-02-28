@@ -1,0 +1,4 @@
+Mark Attendence using the password - 123
+admin login - admin123
+
+database name = shift_management

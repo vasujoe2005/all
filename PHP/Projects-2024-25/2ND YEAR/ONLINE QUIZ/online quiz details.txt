@@ -1,0 +1,10 @@
+admin login:
+USERNAME = admin
+password = 123
+
+user login:
+USERNAME = user
+password = 123
+
+database name = quiz_db
+

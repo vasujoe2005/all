@@ -1,0 +1,4 @@
+database name: hospital_queue
+Admin login:
+Username:admin
+password:123 

@@ -1,0 +1,9 @@
+DATABASE NAME : estate
+
++--------------------+-----------+
+|      USERNAME      |  PASSWORD |
++--------------------+-----------+
+| admin@gmail.com    | 123       |
+| user1@gmail.com    | 123       |
+| agent1@gmail.com   | 123       |
++--------------------+-----------+

@@ -1,0 +1,9 @@
+DATABASE NAME : voting_system
+
++--------------------+-----------+
+|      USERNAME      |  PASSWORD |
++--------------------+-----------+
+| admin@gmail.com    | 123       |
++--------------------+-----------+
+
+Sign up for new voters

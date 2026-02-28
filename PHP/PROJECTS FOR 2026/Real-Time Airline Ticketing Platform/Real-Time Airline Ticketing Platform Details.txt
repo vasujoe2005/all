@@ -1,0 +1,8 @@
+DATABASE NAME : airline_ticketing
+
++--------------------+-----------+
+|      USERNAME      |  PASSWORD |
++--------------------+-----------+
+| admin@gmail.com    | 123       |
+| user1@gmail.com    | 123       |
++--------------------+-----------+

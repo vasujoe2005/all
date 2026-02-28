@@ -1,0 +1,5 @@
+database name= police_reports
+
+when user tries to access view reports it asks for a password , that is , "admin"
+
+any user can file a report in the report form.

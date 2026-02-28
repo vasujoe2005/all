@@ -1,0 +1,201 @@
+.container {
+    max-width: 1200px; /* Set a maximum width for the container */
+    margin: 0 auto; /* Center the container */
+    padding: 20px; /* Add some padding */
+}
+body {
+    background-color: #e0f7fa; /* Light blue background for the entire page */
+    color: #333; /* Default text color */
+    font-family: Arial, sans-serif; /* Set a default font */
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+}
+
+header {
+    background-color:rgb(68, 131, 199); /* Darker blue for header */
+    color: #fff; /* White text color */
+    padding: 20px; /* Padding for header */
+    text-align: center; /* Center text in header */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.button-container {
+    margin-top: 10px; /* Space above buttons */
+}
+
+.btn {
+    background-color:rgb(68, 131, 199); /* Button background color */
+    color: #fff; /* White text color */
+    padding: 10px 20px; /* Padding for buttons */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    text-decoration: none; /* Remove underline */
+    transition: background-color 0.3s, transform 0.3s; /* Smooth transition */
+    margin: 0 5px; /* Space between buttons */
+    font-size: 16px; /* Increase font size */
+}
+
+.btn:hover {
+    background-color: #004494; /* Darker blue on hover */
+    transform: scale(1.05); /* Slightly enlarge button on hover */
+}
+
+main {
+    text-align: center; /* Center align main content */
+    padding: 20px; /* Padding for main content */
+}
+.description {
+    margin: 20px 0; /* Add some margin for spacing */
+    font-size: 1.2em; /* Increase font size for description */
+    color:rgb(27, 67, 111); /* Darker gray for description text */
+    line-height: 1.5; /* Increase line height for better readability */
+    max-width: 600px; /* Limit the width for better layout */
+    margin-left: auto; /* Center the description */
+    margin-right: auto; /* Center the description */
+    padding: 0 20px; /* Add some padding for mobile responsiveness */
+    
+}
+
+header h1 {
+    margin: 0;
+}
+
+h2 {
+    text-align: center;
+    margin: 20px 0;
+    color: #000000;
+}
+
+h10 {
+    font-size: x-large;
+    text-align: center;
+    color: #eefcf0;
+}
+
+/* Button Styles */
+.btn {
+    display: inline-block;
+    background:rgb(68, 131, 199); /* Blue button */
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    margin: 5px; /* Space between buttons */
+}
+
+.btn:hover {
+    background: #0056b3; /* Darker blue on hover */
+}
+
+/* Main Content Styles */
+main {
+    padding: 20px;
+}
+
+/* Form Styles */
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 15px auto;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+textarea,
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color:rgb(68, 131, 199); /* Button color */
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Message Styles */
+.message {
+    text-align: center; /* Center the message */
+    margin: 20px;
+    color: #d9534f; /* Red color for error messages */
+}
+
+.success {
+    color: #5cb85c; /* Green color for success messages */
+}
+
+/* Product and Category Styles */
+.products,
+.categories {
+    display: flex; /* Use flexbox for layout */
+    flex-wrap: wrap; /* Allow items to wrap to the next line */
+    gap: 20px; /* Space between items */
+}
+
+.product-item,
+.category-block {
+    background-color: #f9f9f9; /* Light background color */
+    border: 1px solid #ddd; /* Border around the item */
+    border-radius: 5px; /* Rounded corners */
+    padding: 15px; /* Padding inside the item */
+    width: calc(33.333% - 20px); /* Three items per row with gap */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    transition: transform 0.2s; /* Smooth transition for hover effect */
+    text-align: center; /* Center text */
+}
+
+/* Hover effect for product and category items */
+.product-item:hover,
+.category-block:hover {
+    transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .product-item,
+    .category-block {
+        width: calc(50% - 20px); /* Two items per row on smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .product-item,
+    .category-block {
+        width: 100%; /* One item per row on very small screens */
+    }
+}
+
+.main-heading {
+    font-size: 2.5em; /* Increase font size for the heading */
+    color:rgb(68, 131, 199); /* Use the primary color for the heading */
+    margin-bottom: 10px; /* Space below the heading */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+    font-weight: bold; /* Make the heading bold */
+}
+
+.footer {
+    background-color:rgb(68, 131, 199); /* Darker blue for footer */
+    color: #fff; /* White text color */
+    text-align: center; /* Center text in footer */
+    padding: 10px; /* Padding for footer */
+    position: relative; /* Positioning for footer */
+    bottom: 0; /* Stick to the bottom */
+    width: 100%; /* Full width */
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}

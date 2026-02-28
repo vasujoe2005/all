@@ -1,0 +1,12 @@
+admin login:
+phone number = admin
+password = 123
+
+user login:
+phone number = 1234567890
+password = 123
+
+database name = phone_store
+
+
+PLEASE CHANGE THE ADDRESS IN THE FOOTER IN ALL THE PAGES..

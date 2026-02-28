@@ -1,0 +1,8 @@
+DATABASE NAME : library_management
+
++----------------------+---------------+
+|       USERNAME       |    PASSWORD   |
++----------------------+---------------+
+| admin                | password      |
+| member1              | password      |
++----------------------+---------------+

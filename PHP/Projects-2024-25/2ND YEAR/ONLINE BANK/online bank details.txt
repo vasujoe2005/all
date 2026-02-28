@@ -1,0 +1,15 @@
+admin login:
+Account number = admin
+Pin = 123
+
+user login:
+Account number = 1234567890
+Pin = 1234
+Account number = 9876543210
+Pin = 1234
+Account number = 4567891230
+Pin = 1234
+Account number = 3216549870
+Pin = 1234
+
+database name = online_bank

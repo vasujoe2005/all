@@ -1,0 +1,11 @@
+user login:
+USERNAME = user
+Phone number 1234567890
+password = 123
+
+USERNAME = Prabakar
+phone number=9942644411
+password = 123
+
+
+database name = train_booking

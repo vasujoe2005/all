@@ -1,0 +1,19 @@
+user login:
+USERNAME = user1
+Phone number = 1234567890
+password = 123
+
+USERNAME = user2
+Phone number = 9876543210
+password = 123
+
+USERNAME = user3
+Phone number = 9876501234
+password = 123
+
+USERNAME = Admin
+phone number = admin
+password = 123
+
+
+database name = railway_reservation

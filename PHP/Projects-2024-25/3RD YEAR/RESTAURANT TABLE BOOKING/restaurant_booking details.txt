@@ -1,0 +1,7 @@
+database name = restaurant_booking
+
+admin login password:123
+
+no user login required
+
+enter user details as your wish while booking the table..

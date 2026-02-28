@@ -1,0 +1,212 @@
+:root {
+    --primary-color: #333333;
+    /* Dark Grey/Black for "primary" actions to stay within black/grey theme */
+    --primary-hover: #000000;
+    --secondary-color: #666666;
+    --bg-color: #f8f9fa;
+    --card-bg: #ffffff;
+    --text-color: #000000;
+    /* Black */
+    --text-muted: #666666;
+    /* Grey */
+    --border-color: #d1d5db;
+    --sidebar-bg: #1a1a1a;
+    --sidebar-text: #e5e5e5;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    min-height: 100vh;
+}
+
+/* Card Styling */
+.glass-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    /* More professional, less rounded */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #000000;
+    font-weight: 700;
+}
+
+.text-primary {
+    color: #333333 !important;
+}
+
+.text-muted {
+    color: #666666 !important;
+}
+
+/* Sidebar with Scroll */
+.sidebar {
+    background-color: var(--sidebar-bg);
+    color: var(--sidebar-text);
+    height: 100vh;
+    width: 260px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow-y: auto;
+    /* Enable Scroll */
+    border-right: 1px solid #333;
+}
+
+/* Custom Scrollbar for Sidebar */
+.sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.sidebar h4,
+.sidebar h5 {
+    color: #ffffff !important;
+}
+
+.sidebar .nav-link {
+    color: #b3b3b3;
+    font-weight: 500;
+    padding: 12px 24px;
+    transition: all 0.2s;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-right: 4px solid #ffffff;
+}
+
+.sidebar .nav-link i {
+    width: 24px;
+    text-align: center;
+    margin-right: 10px;
+    color: #999;
+}
+
+.sidebar .nav-link:hover i,
+.sidebar .nav-link.active i {
+    color: #fff;
+}
+
+/* Main Content Area */
+.main-content {
+    margin-left: 260px;
+    padding: 30px;
+}
+
+/* Buttons and Inputs */
+.btn-primary {
+    background-color: #333;
+    border-color: #333;
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #000;
+    border-color: #000;
+}
+
+.form-control,
+.form-select {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    color: #000;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #666;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+    color: #000;
+}
+
+/* Table Styling */
+.table {
+    color: #000;
+}
+
+.table thead th {
+    background-color: #f1f1f1;
+    color: #000 !important;
+    border-bottom: 2px solid #ccc;
+    font-weight: 700;
+}
+
+.table td {
+    vertical-align: middle;
+    border-bottom: 1px solid #eee;
+}
+
+/* Badges and Items in Grid */
+.hover-effect {
+    background-color: #f3f3f3 !important;
+    border: 1px solid #ddd !important;
+    color: #000 !important;
+}
+
+.hover-effect .fw-bold {
+    color: #000 !important;
+}
+
+.hover-effect .text-info {
+    color: #444 !important;
+    /* Dark grey for staff name */
+}
+
+.hover-effect .text-white-50 {
+    color: #666 !important;
+    /* Grey for room */
+}
+
+/* Grid Break/Lunch Row */
+.bg-primary.bg-opacity-10 {
+    background-color: #e5e5e5 !important;
+    /* Light grey */
+}
+
+.text-info {
+    color: #333 !important;
+}
+
+/* Alerts */
+.alert-primary {
+    background-color: #e5e5e5;
+    border-color: #ccc;
+    color: #000;
+}
+
+.text-danger {
+    color: #cc0000 !important;
+}
+
+.bg-danger {
+    background-color: #cc0000 !important;
+}

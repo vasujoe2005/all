@@ -1,0 +1,19 @@
+admin login:
+USERNAME = admin
+password = 123
+
+user login:
+USERNAME = user1
+password = 123
+
+USERNAME = user2
+password = 123
+
+USERNAME = user3
+password = 123
+
+
+database name = elearning_platform
+
+to enroll a course have to login and click view course and click enroll and it'll appear in dashboard..
+

@@ -1,0 +1,12 @@
+admin login:
+username = admin@gmail.com
+password = 123
+
+user login:
+username = user@gmail.com
+password = 123
+
+database name = movie_booking
+
+
+

@@ -1,0 +1,417 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4; /* Light gray background */
+    color: #333; /* Dark text color for contrast */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navigation Styles */
+.navbar {
+    background-color: #9966cc; /* Amethyst purple background */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff; /* White text color */
+}
+
+.nav-link {
+    font-size: 16px;
+    margin: 0 10px;
+    color: #fff; /* White text color */
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: rgb(236, 211, 246); /* Lighter shade on hover */
+}
+
+/* Movie Cards */
+.movie-card {
+    transition: transform 0.3s ease;
+    margin-bottom: 30px;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    background-color: rgb(236, 211, 246); /* Light pastel maroon for cards */
+}
+
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333; /* Dark text color */
+}
+
+.card-text {
+    color: #666; /* Slightly lighter text color */
+    margin-bottom: 20px;
+}
+
+/* Seat Selection */
+.screen {
+    background: linear-gradient(to bottom, #9966cc, #7a5b9d); /* Darker amethyst gradient for screen */
+    border-radius: 5px;
+    margin-bottom: 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.seat-container {
+    padding: 30px;
+    background: rgb(236, 211, 246); /* Light pastel maroon for seat container */
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.seat-row {
+    margin-bottom: 10px;
+}
+
+.seat {
+    width: 35px;
+    height: 35px;
+    margin: 5px;
+    border-radius: 5px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff; /* White text color */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    background-color: #fff; /* Available seats are white */
+}
+
+.seat:not(.booked):hover {
+    transform: scale(1.1);
+    background-color: rgb(236, 211, 246); /* Lighter maroon for hover effect */
+}
+
+.seat.selected {
+    background-color: #28a745; /* Selected seats are green */
+    animation: pulse 1s infinite;
+}
+
+.seat.booked {
+    background-color: #dc3545; /* Booked seats are red */
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Forms */
+.form-container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgb(236, 211, 246); /* Light pastel maroon for forms */
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0 .1);
+}
+
+.form-control {
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    padding: 12px;
+    margin-bottom: 20px;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #9966cc; /* Amethyst purple on focus */
+    box-shadow: none;
+}
+
+.form-label {
+    font-weight: bold;
+    color: #333; /* Dark text color */
+    margin-bottom: 8px;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #9966cc; /* Amethyst purple for primary buttons */
+    border: none;
+    color: #fff; /* White text color */
+}
+
+.btn-primary:hover {
+    background-color: #7a5b9d; /* Darker amethyst on hover */
+    transform: translateY(-2px);
+}
+
+.btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* Booking Confirmation */
+.booking-details {
+    background: rgb(236, 211, 246); /* Light pastel maroon for booking details */
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.booking-details h4 {
+    color: #9966cc; /* Amethyst purple for headings */
+    margin-bottom: 15px;
+}
+
+.booking-details p {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.booking-details strong {
+    color: #333; /* Dark text color */
+}
+
+/* Footer */
+footer {
+    background-color: #7a5b9d; /* Darker amethyst for footer */
+    color: #fff; /* White text color */
+    padding: 40px 0;
+    margin-top: 50px;
+}
+
+footer h5 {
+    color: rgb(236, 211, 246); /* Lighter shade for footer headings */
+    margin-bottom: 20px;
+}
+
+footer p {
+    margin-bottom: 10px;
+    color: #adb5bd; /* Slightly lighter text color */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .card-img-top {
+        height: 200px;
+    }
+    
+    .seat {
+        width: 30px;
+        height: 30px;
+        font-size: 10px;
+        margin: 3px;
+    }
+    
+    .booking-details {
+        padding: 15px;
+    }
+    
+    .form-container {
+        padding: 20px;
+        margin: 20px auto;
+    }
+}
+
+/* Alert Messages */
+.alert {
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: none;
+}
+
+.alert-danger {
+    background-color: #fff3f3;
+    color: #dc3545;
+    border-left: 4px solid #dc3545;
+}
+
+.alert-success {
+    background-color: #f0fff4;
+    color: #28a745;
+    border-left: 4px solid #28a745;
+}
+
+/* Loading States */
+.loading {
+    opacity: 0.7;
+    pointer-events: none;
+    position: relative;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #9966cc; /* Amethyst purple for loading spinner */
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.movie-poster-card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.movie-poster-card:hover {
+    transform: scale(1.05);
+}
+
+.card-footer {
+    background-color: rgb(236, 211, 246); /* Light pastel maroon for card footer */
+    border-top: none;
+}
+
+.movie-poster img {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,  0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.movie-poster img:hover {
+    transform: scale(1. 05);
+}
+
+/* Add these styles to your styles.css file */
+.navbar-logo {
+    height: 40px;
+    width: auto;
+    margin-right: 10px;
+}
+
+.movie-poster {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 2/3;
+}
+
+.movie-poster-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.movie-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.movie-poster:hover .movie-overlay {
+    opacity: 1;
+}
+
+.movie-poster:hover .movie-poster-img {
+    transform: scale(1.1);
+}
+
+.book-now {
+    transform: translateY(20px);
+    transition: transform 0.3s ease;
+}
+
+.movie-poster:hover .book-now {
+    transform: translateY(0);
+}
+
+.seat {
+    position: relative;
+    background-color: #fff; /* Available seats are white */
+}
+
+.seat.selected {
+    background-color: #28a745; /* Selected seats are green */
+}
+
+.seat.booked {
+    background-color: #dc3545; /* Booked seats are red */
+}
+
+.seat:not(.booked):hover::after {
+    content: attr(title);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+    z-index: 1000;
+}
+.fancy-heading {
+    font-family: 'Cinzel', serif; /* Choose a decorative font */
+    font-size: 2.5rem; /* Adjust the size */
+    font-weight: bold;
+    text-transform: uppercase; /* Optional for uppercase text */
+    color: #7c185e; /* Pick a striking color */
+    letter-spacing: 2px; /* Add spacing for a modern look */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3); /* Add a shadow for depth */
+}

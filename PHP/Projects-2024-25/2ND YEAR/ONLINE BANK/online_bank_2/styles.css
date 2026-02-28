@@ -1,0 +1,121 @@
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a2e; /* Dark blue background */
+    margin: 0;
+    padding: 20px;
+    color: #eaeaea; /* Light text color */
+}
+
+/* Container Styles */
+.login-container, 
+.loan-application-container,
+.deposit-withdrawal-container,
+.loan-repayment-container,
+.admin-dashboard {
+    background-color: #16213e; /* Darker blue for containers */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, select, button {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #0f3460; /* Darker blue for input fields */
+    color: #eaeaea; /* Light text color for input fields */
+}
+
+button {
+    background-color: #d5006d; /* Pink color */
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #ff6f61; /* Lighter pink on hover */
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #d5006d; /* Pink color */
+    color: white;
+}
+
+/* Error and Success Messages */
+.error {
+    color: #ff4d4d; /* Bright red for error messages */
+    margin: 10px 0;
+}
+
+.success {
+    color: #4caf50; /* Green for success messages */
+    margin: 10px 0;
+}
+
+/* Admin Dashboard Styles */
+.dashboard-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background-color: #0f3460; /* Darker blue for stat cards */
+    border-radius: 5px;
+    padding: 15px;
+    text-align: center;
+    flex: 1;
+    margin: 0 10px;
+    color: #eaeaea; /* Light text color */
+}
+
+.stat-card h3 {
+    margin-bottom: 10px;
+    color: #eaeaea; /* Pink color for headings */
+}
+
+.financial-summary {
+    margin-bottom: 20px;
+    background-color: #16213e; /* Darker blue for financial summary */
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .dashboard-stats {
+        flex-direction: column;
+    }
+
+    .stat-card {
+        margin: 10px 0;
+    }
+}

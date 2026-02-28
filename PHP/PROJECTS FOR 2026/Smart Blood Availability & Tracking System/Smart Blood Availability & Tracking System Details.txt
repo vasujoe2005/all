@@ -1,0 +1,9 @@
+DATABASE NAME : blood_system
+
++-------------------------------+---------------+
+|            EMAIL              |    PASSWORD   |
++-------------------------------+---------------+
+| admin@gmail.com               | password      |
+| donor1@gmail.com              | password      |
+| receiver1@gmail.com           | password      |
++-------------------------------+---------------+

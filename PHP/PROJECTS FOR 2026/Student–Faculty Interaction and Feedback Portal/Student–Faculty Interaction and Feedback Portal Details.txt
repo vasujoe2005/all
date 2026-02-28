@@ -1,0 +1,8 @@
+DATABASE NAME : student_faculty_portal 
+
++-----------------------+-----------+
+|       USERNAME        |  PASSWORD |
++-----------------------+-----------+
+| faculty1@gmail.com    | 123       |
+| student1@gmail.com    | 123       |
++-----------------------+-----------+

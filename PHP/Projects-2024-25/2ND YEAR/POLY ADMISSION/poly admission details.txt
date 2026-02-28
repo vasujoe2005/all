@@ -1,0 +1,21 @@
+admin login:
+USERNAME = admin
+password = 123
+
+user login:
+USERNAME = user1
+password = 123
+
+USERNAME = user2
+password = 123
+
+USERNAME = user3
+password = 123
+
+USERNAME = user4
+password = 123
+
+USERNAME = user5
+password = 123
+
+database name = poly_admission

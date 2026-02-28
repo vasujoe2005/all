@@ -1,0 +1,19 @@
+admin login:
+Account number = admin
+Pin = 123
+
+user login:
+Account number = 1234567890
+Pin = 1234
+Account number = 9876543210
+Pin = 1234
+Account number = 4567891230
+Pin = 1234
+Account number = 3216549870
+Pin = 1234
+Account number = 8765432091
+Pin = 1234
+Account number = 3456789688
+Pin = 1234
+
+database name = loan_management_system

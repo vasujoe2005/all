@@ -1,0 +1,35 @@
+body {
+    background-image: url('https://www.shutterstock.com/shutterstock/videos/1055978897/thumb/1.jpg?ip=x480');
+    background-size: cover; /* Ensures the image covers the entire background */
+    background-position: center; /* Centers the background image */
+    color: #ffffff; /* Sets the text color to white for contrast */
+    font-family: Arial, sans-serif; /* Sets a clean font for the body text */
+}
+
+h1 {
+    text-align: center; /* Centers the heading */
+    margin-top: 50px; /* Adds space above the heading */
+    font-size: 2.5em; /* Increases the font size of the heading */
+}
+
+table {
+    width: 80%; /* Sets the table width */
+    margin: 20px auto; /* Centers the table */
+    border-collapse: collapse; /* Collapses table borders */
+    background-color: rgba(0, 0, 0, 0.7); /* Adds a semi-transparent background to the table */
+}
+
+th, td {
+    padding: 15px; /* Adds padding to table cells */
+    text-align: left; /* Aligns text to the left */
+    border-bottom: 1px solid #ffffff; /* Adds a white border below table rows */
+}
+
+a {
+    color: #ffcc00; /* Sets link color to a bright yellow */
+    text-decoration: none; /* Removes underline from links */
+}
+
+a:hover {
+    text-decoration: underline; /* Underlines links on hover */
+}

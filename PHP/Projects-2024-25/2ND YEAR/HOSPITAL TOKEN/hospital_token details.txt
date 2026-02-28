@@ -1,0 +1,4 @@
+database name: hospital_token
+Admin login:
+Username:admin
+password:123 

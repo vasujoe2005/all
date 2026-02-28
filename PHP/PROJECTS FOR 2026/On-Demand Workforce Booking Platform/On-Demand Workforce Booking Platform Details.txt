@@ -1,0 +1,49 @@
+DATABASE NAME : workforce_booking
+
++------------------------+-----------+----------+
+|       USERNAME         |   ROLE    | PASSWORD |
++------------------------+-----------+----------+
+| admin1                 | admin     | 123      |
+| client1                | client    | 123      |
+| client2                | client    | 123      |
+| electrician1           | worker    | 123      |
+| electrician2           | worker    | 123      |
+| plumber1               | worker    | 123      |
+| plumber2               | worker    | 123      |
+| mechanic2w1            | worker    | 123      |
+| mechanic2w2            | worker    | 123      |
+| mechanic4w1            | worker    | 123      |
+| mechanic4w2            | worker    | 123      |
+| carpenter1             | worker    | 123      |
+| carpenter2             | worker    | 123      |
+| housekeeper1           | worker    | 123      |
+| housekeeper2           | worker    | 123      |
+| gardener1              | worker    | 123      |
+| gardener2              | worker    | 123      |
+| interiordesigner1      | worker    | 123      |
+| interiordesigner2      | worker    | 123      |
+| painter1               | worker    | 123      |
+| painter2               | worker    | 123      |
+| mason1                 | worker    | 123      |
+| mason2                 | worker    | 123      |
+| welder1                | worker    | 123      |
+| welder2                | worker    | 123      |
+| actech1                | worker    | 123      |
+| actech2                | worker    | 123      |
+| reftech1               | worker    | 123      |
+| reftech2               | worker    | 123      |
+| washingtech1           | worker    | 123      |
+| washingtech2           | worker    | 123      |
+| mobiletech1            | worker    | 123      |
+| mobiletech2            | worker    | 123      |
+| computertech1          | worker    | 123      |
+| computertech2          | worker    | 123      |
+| security1              | worker    | 123      |
+| security2              | worker    | 123      |
+| driver1                | worker    | 123      |
+| driver2                | worker    | 123      |
+| delivery1              | worker    | 123      |
+| delivery2              | worker    | 123      |
+| tutor1                 | worker    | 123      |
+| tutor2                 | worker    | 123      |
++------------------------+-----------+----------+
